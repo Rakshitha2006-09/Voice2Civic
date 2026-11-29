@@ -1,0 +1,7 @@
+index.html
+Dockerfile
+docker-compose.yml
+.dockerignore
+README.md
+nginx/
+    default.conf
